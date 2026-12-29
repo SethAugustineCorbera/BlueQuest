@@ -231,7 +231,7 @@
             justify-content: center;
             align-items: center;
             position: relative;
-            background: url('/images/hero.jpg') no-repeat center/cover;
+            background: url('./images/hero.jpg') no-repeat center/cover;
             text-align: center;
         }
 
@@ -1633,7 +1633,7 @@
 
         /* HERO SECTION */
         body.dark-mode .hero {
-            background: url('/images/hero.jpg') no-repeat center/cover;
+            background: url('./images/hero.jpg') no-repeat center/cover;
         }
 
         body.dark-mode .hero::after {
@@ -2156,7 +2156,7 @@
                 <!-- Trivia Card 1 -->
                 <div class="trivia-card active" data-index="0">
                     <div class="trivia-card-bg"
-                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('/images/river.png');">
+                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('./images/river.png');">
                     </div>
                     <div class="trivia-content">
                         <div class="trivia-counter">01</div>
@@ -2171,7 +2171,7 @@
                 <!-- Trivia Card 2 -->
                 <div class="trivia-card" data-index="1">
                     <div class="trivia-card-bg"
-                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('/images/octu.png');">
+                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('./images/octu.png');">
                     </div>
                     <div class="trivia-content">
                         <div class="trivia-counter">02</div>
@@ -2185,7 +2185,7 @@
                 <!-- Trivia Card 3 -->
                 <div class="trivia-card" data-index="2">
                     <div class="trivia-card-bg"
-                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('/images/walk.png');">
+                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('./images/walk.png');">
                     </div>
                     <div class="trivia-content">
                         <div class="trivia-counter">03</div>
@@ -2199,7 +2199,7 @@
                 <!-- Trivia Card 4 -->
                 <div class="trivia-card" data-index="3">
                     <div class="trivia-card-bg"
-                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('/images/deep.png');">
+                        style="background-image: linear-gradient(rgba(0, 40, 85, 0.7), rgba(0, 40, 85, 0.9)), url('./images/deep.png');">
                     </div>
                     <div class="trivia-content">
                         <div class="trivia-counter">04</div>
@@ -3103,7 +3103,7 @@
                 btn.title = '';
                 // create img element for icons (use project images)
                 const img = document.createElement('img');
-                img.src = '/images/view.png';
+                img.src = './images/view.png';
                 img.alt = '';
                 img.style.width = '18px';
                 img.style.height = '18px';
@@ -3116,11 +3116,11 @@
                     if (input.type === 'password') {
                         input.type = 'text';
                         btn.setAttribute('aria-label', 'Hide password');
-                        if (img) img.src = '/images/hide.png';
+                        if (img) img.src = './images/hide.png';
                     } else {
                         input.type = 'password';
                         btn.setAttribute('aria-label', 'Show password');
-                        if (img) img.src = '/images/view.png';
+                        if (img) img.src = './images/view.png';
                     }
                     input.focus();
                 });
@@ -3237,3 +3237,4 @@
 </body>
 
 </html>
+
