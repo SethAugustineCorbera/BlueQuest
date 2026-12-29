@@ -1,0 +1,11 @@
+<?php
+require __DIR__ . '/../vendor/autoload.php';
+$app = require_once __DIR__ . '/../bootstrap/app.php';
+$kernel = $app->make(Illuminate\Contracts\Console\Kernel::class);
+$kernel->bootstrap();
+
+use Illuminate\Support\Facades\DB;
+
+$users = DB::table('users')->get();
+echo "Users: " . $users->count() . PHP_EOL;
+foreach ($users as $u) echo json_encode($u) . PHP_EOL;
